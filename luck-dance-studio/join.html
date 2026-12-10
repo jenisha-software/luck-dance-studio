@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <meta name="theme-color" content="#09080f">
+ <meta name="description" content="Luck Dance Studio — move with passion, dance with purpose. Discover classes, instructors and student achievements.">
+ <title>Join a Class | Luck Dance Studio</title>
+ <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html" aria-label="Luck Dance Studio home">
+      <span class="brand-mark">✦</span><span>LUCK<small>DANCE STUDIO</small></span>
+    </a>
+    <nav class="nav-links" aria-label="Main navigation"><a href="index.html" class="">Home</a><a href="about.html" class="">About</a><a href="join.html" class="active">Join a Class</a><a href="achievements.html" class="">Achievements</a><a href="privacy.html" class="">Privacy</a></nav>
+    <a class="nav-cta" href="join.html">Join the studio <span>↗</span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+  </div>
+</header>
+<main>
+
+<section class="page-hero"><div class="container"><div class="breadcrumb"><a href="index.html">Home</a> / Join a Class</div><span class="eyebrow">Your next chapter begins here</span><h1>Let's get you<br><span class="gradient-text">moving.</span></h1><p>Share a few details and tell us what you'd love to learn. Our team can then guide you towards a suitable class.</p></div></section>
+<section class="section"><div class="container form-layout">
+ <aside class="form-aside reveal"><span class="eyebrow">Welcome to the studio</span><h2 style="font-size:32px;margin-top:16px">Every dancer<br>starts somewhere.</h2><p>New to dance? That's absolutely fine. Let us know your interests and experience so we can help you take the right first step.</p>
+  <div class="contact-line">✦ Beginner-friendly enquiry</div><div class="contact-line">✦ Different styles and interests</div><div class="contact-line">✦ Guidance on class options</div><div class="contact-line">✦ A community that moves together</div>
+  <p style="font-size:11px;margin-top:22px">Academy phone, address and class timings can be added here once confirmed.</p>
+ </aside>
+ <div class="form-card reveal delay-1"><h2>Class enquiry form</h2><p>Fields marked * are required.</p>
+  <form id="joinForm">
+   <div class="form-grid">
+    <div class="field"><label for="studentName">Student name *</label><input id="studentName" name="studentName" type="text" placeholder="Your full name" required></div>
+    <div class="field"><label for="phone">Phone number *</label><input id="phone" name="phone" type="tel" placeholder="Your contact number" required pattern="[0-9+() -]{8,18}"></div>
+    <div class="field"><label for="email">Email address</label><input id="email" name="email" type="email" placeholder="name@example.com"></div>
+    <div class="field"><label for="age">Age *</label><input id="age" name="age" type="number" min="3" max="99" placeholder="Your age" required></div>
+    <div class="field"><label for="style">Preferred dance style *</label><select id="style" name="style" required><option value="">Choose a style</option><option>Hip-Hop</option><option>Freestyle</option><option>Contemporary</option><option>Classical</option><option>Bollywood</option><option>Not sure yet</option></select></div>
+    <div class="field"><label for="experience">Experience level *</label><select id="experience" name="experience" required><option value="">Choose your level</option><option>Beginner</option><option>Some experience</option><option>Intermediate</option><option>Advanced</option></select></div>
+    <div class="field"><label for="timing">Preferred class timing</label><select id="timing" name="timing"><option value="">Choose preference</option><option>Morning</option><option>Afternoon</option><option>Evening</option><option>Flexible</option></select></div>
+    <div class="field"><label for="mode">Enquiry for</label><select id="mode" name="mode"><option>Myself</option><option>My child</option><option>Someone else</option></select></div>
+    <div class="field full"><label for="message">Anything you'd like us to know?</label><textarea id="message" name="message" placeholder="Tell us about your goals or ask a question..."></textarea></div>
+    <div class="field full"><label style="display:flex;gap:10px;align-items:flex-start;font-weight:400"><input type="checkbox" required style="width:auto;margin-top:3px"> I agree that Luck Dance Studio may contact me about this class enquiry. *</label></div>
+    <div class="field full"><button class="btn" type="submit">Send class enquiry ↗</button></div>
+   </div>
+   <div class="form-message" id="formMessage" role="status" aria-live="polite"></div>
+   <p class="form-note">Demo form: this page currently validates the details in your browser only. Connect an email service or backend before accepting real student registrations. See our <a href="privacy.html" style="color:#d8a5ff;text-decoration:underline">Privacy Policy</a>.</p>
+  </form>
+ </div>
+</div></section>
+
+</main>
+
+<footer class="footer">
+ <div class="container">
+  <div class="footer-grid">
+   <div class="footer-about">
+    <a class="brand" href="index.html"><span class="brand-mark">✦</span><span>LUCK<small>DANCE STUDIO</small></span></a>
+    <p>A space to move freely, build confidence and discover the joy of dance. Find your rhythm with us.</p>
+   </div>
+   <div><h4>Explore</h4><div class="footer-links">
+    <a href="index.html">Home</a><a href="about.html">About the studio</a><a href="join.html">Join a class</a><a href="achievements.html">Achievements</a>
+   </div></div>
+   <div><h4>Studio</h4><div class="footer-links">
+    <a href="join.html">Class enquiry</a><a href="privacy.html">Privacy policy</a><span>Location: Add studio address</span><span>Phone: Add contact number</span>
+   </div></div>
+   <div><h4>Follow our journey</h4><div class="socials">
+    <a href="#" aria-label="Instagram">IG</a><a href="#" aria-label="Facebook">f</a><a href="#" aria-label="Google Business Profile">G</a>
+   </div><p class="muted" style="font-size:11px;margin-top:14px">Replace these sample links with the academy's official profiles.</p></div>
+  </div>
+  <div class="footer-bottom"><span>© <span id="currentYear"></span> Luck Dance Studio. All rights reserved.</span><span><a href="privacy.html">Privacy Policy</a> &nbsp;·&nbsp; Made to move.</span></div>
+ </div>
+</footer>
+<script src="js/script.js"></script>
+</body>
+</html>
